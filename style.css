@@ -1,0 +1,23 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+body { background: linear-gradient(135deg, #11998e, #38ef7d); min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px; }
+.app { width: 100%; max-width: 500px; background: white; border-radius: 25px; padding: 30px; box-shadow: 0 20px 50px rgba(0,0,0,0.3); }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
+.header h1 { font-size: 24px; color: #11998e; display: flex; align-items: center; gap: 10px; }
+.score { display: flex; gap: 20px; font-size: 14px; color: #64748b; }
+.score b { color: #11998e; }
+.question { font-size: 20px; font-weight: 600; color: #1e293b; margin-bottom: 25px; padding: 20px; background: #f1f5f9; border-radius: 15px; }
+.options { display: flex; flex-direction: column; gap: 12px; }
+.option { padding: 15px 20px; background: #f1f5f9; border-radius: 12px; cursor: pointer; transition: all 0.3s; border: 2px solid transparent; }
+.option:hover { background: #e2e8f0; }
+.option.correct { background: #d1fae5; border-color: #10b981; color: #065f46; }
+.option.wrong { background: #fee2e2; border-color: #ef4444; color: #991b1b; }
+.result { text-align: center; padding: 30px; }
+.result i { font-size: 80px; color: #fbbf24; margin-bottom: 20px; }
+.result h2 { font-size: 28px; color: #11998e; margin-bottom: 15px; }
+.final-score { font-size: 24px; font-weight: 700; color: #1e293b; margin-bottom: 10px; }
+.final-score span { color: #11998e; }
+.message { color: #64748b; margin-bottom: 25px; }
+.result button { background: #11998e; color: white; border: none; padding: 15px 40px; border-radius: 30px; font-size: 16px; font-weight: 600; cursor: pointer; transition: transform 0.3s; }
+.result button:hover { transform: scale(1.05); }
+.progress-bar { height: 8px; background: #e2e8f0; border-radius: 10px; margin-top: 25px; overflow: hidden; }
+.progress { height: 100%; background: linear-gradient(90deg, #11998e, #38ef7d); border-radius: 10px; transition: width 0.3s; width: 10%; }
